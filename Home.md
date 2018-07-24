@@ -37,6 +37,8 @@ Code inspections rise warning/errors according to some good practices rules.
 ## Configure Save Actions Plugin
 Save Actions plugins apply a set of rules when a file is saved. To configure it apply these rules:
 
+![SaveActionsConf](/Users/carlosmartinez/Desktop/SaveActionsConf.png)
+
 ***
 
 # Estandarice project
